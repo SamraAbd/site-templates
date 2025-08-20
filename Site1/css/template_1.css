@@ -1,0 +1,216 @@
+header {
+    background: linear-gradient(#d5d5d5, #fff, #fff, #fff, #fff);
+    text-align: center;
+    padding: 37px 0 24px 0;
+}
+#logo img { width: 25%; }
+menu { padding: 20px 0 0 0 }
+menu li {
+    font: .7em Tahoma, sans-serif;
+    color: #b7b7b7;
+    padding: 0 10px 7px 10px;
+}
+menu li a {
+    display: block;
+    font: bold .9rem Georgia, serif;
+    text-transform: uppercase;
+    color: #666;
+}
+
+main {
+    background: #fff url('../img/main_bg.png') repeat-x;
+    padding: 20px 0 0 0;
+}
+#slider {
+    height: 340px;
+    border: 1px solid #c6c6c6;
+    border-radius: 7px;
+    background: url('../img/slider_1.jpg') center/cover;
+}
+hr { border-top: 1px solid #e5e5e5; }
+h1 {
+    font: bold 1.5em Georgia, serif;
+    color: #000;
+    text-align: center;
+    padding: 22px 0;
+}
+h2 {
+    font: bold 1.3em Georgia, serif;
+    text-transform: capitalize;
+    color: #11719e;
+}
+h3 {
+    font: bold 1.2em Georgia, serif;
+    border-bottom: 1px dashed #d3d3d3;
+    text-transform: capitalize;
+    padding: 6px 0;
+    color: #444;
+}
+h6 {
+    font: .75em Helvetica, sans-serif;
+    color: #8c8c8c;
+}
+article p {
+    font: .8em/1.5 Helvetica, sans-serif;
+    color: #3e3e3e;
+}
+article img {
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding:0;
+    background: #f3f3f3;
+    width:100%;
+    margin: 1em 0;
+}
+.row {  padding: 24px 0; }
+.col {  padding: 12px 10px; }
+
+.btn {
+    display: inline-block;
+    width: 160px;
+    padding: 8px 13px;
+    margin: 20px 0;
+    border-radius: 4px;
+    text-align: left;
+}
+.btn span { float: right;}
+.sc h3{
+    font-size: 18px;
+    line-height: 14px;
+    color: #444444;
+    font-family: "Georgia";
+    font-weight: 500;
+}
+
+.sm img{
+    border-radius: 5px;
+}
+
+.nwsp p{
+    width: 299px;
+    height: 57px;
+    font-size: 12px;
+    line-height: 14px;
+    color: #444444;
+    font-family: "Helvetica";
+}
+.btn1 {
+    border: 1px solid #d8d8d8;
+    font: .75em Helvetica, sans-serif;
+    background: linear-gradient(to right, #e8e8e8, #f7f7f7, #e8e8e8, #eaeaea);
+    color: #016999;
+}
+.btn2 {
+    border: 1px solid #004a80;
+    font: .8em Georgia, serif;
+    color: #fff;
+    background: linear-gradient(to right, #31659a, #4b84bc, #3e6d9c, #306193);
+}
+footer {
+    height: 183px;
+    background: #333;
+    border-top: 10px solid #4c4c4c;
+}
+.second h3{
+    font-size: 18px;
+    line-height: 14px;
+    color: #444444;
+    font-family: "Georgia";
+    font-weight: 500;
+}
+.nwsp h3{
+    font-size: 18px;
+    line-height: 14px;
+    color: #444444;
+    font-weight: bold;
+    font-family: "Gill Sans";
+}
+.news{
+    padding: 15px 0;
+    border-bottom: 1px dashed #d3d3d3;
+    /* display: inline-block; */
+    display: flex;
+    gap: 15px;
+    
+}
+.news img{
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    background:#dadada ;
+    padding: 5px;
+    float: left;
+}
+.news img::after{
+    display: table;
+    content: '';
+    clear: both;
+}
+.news p{
+    float: left;
+    overflow: auto;
+    font-size: 12px;
+    line-height: 14px;
+    color: #444444;
+    font-family: "Helvetica";
+}
+.row input{
+    width: 90%;
+    padding: 12px;
+    margin: 20px 0;
+}
+.foot{
+    padding-left: 20px;
+    font-size: 11px;
+    line-height: 10px;
+    color: #999999;
+    font-family: "Helvetica";
+}
+.refFirst{
+    margin-top: 20px;
+    text-align: left;
+    
+}
+ul{
+    padding-left: 0;
+}
+ul li{
+    display: inline-block;
+    list-style-type: none;
+    border-right: 1px solid #999999;
+    padding-right:5px;
+}
+a{
+    text-decoration: none;
+}
+ul li{
+    list-style-type: none;
+}
+@media only screen and (min-width: 768px) {
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+    .foot{
+        display:flex;
+        justify-content: space-between;
+    }
+    .refSecond{
+        margin-top: 20px;
+    }
+    header { text-align: initial; }
+    menu { float: right; }
+    menu li { 
+        display: inline-block; 
+        border-left: 1px dotted #d6d6d6;
+    }
+    /* .row { overflow: auto; } */
+    .row::after {
+        display: table;
+        content: '';
+        clear: both;
+    }
+    .col {
+        width: 30%;
+        float: left;
+    }
+}

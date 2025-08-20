@@ -1,0 +1,283 @@
+:root{
+    --green:#a1c927;
+    --red:#fd634d;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.textRed{color:var(--red)}
+.textGreen{color: var(--green);}
+.textWhite{color: #fff;}
+.textGrey{color: #464c50;}
+.bgRed{background-color: var(--red);}
+.bgGreen{background-color: var(--green);}
+.bgWhite{background-color: #fff;}
+
+.height50{min-height: 50vh;}
+
+
+header{
+    background-image: url('img/headerbg.jpg');
+    background-size: cover;
+    background-position: 60% 40%;
+    height: 100vh;
+    text-align: center;
+    position: relative;
+}
+nav{
+    padding: 40px;
+}
+nav ul li{
+    font-size: .8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Avenir Next Rounded";
+    list-style-type: none;
+}
+.motto{
+    position: absolute;
+    left: 40px;
+    bottom: 40px;
+    margin: auto;
+}
+.motto h1{
+    font-size: 2.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Myriad Pro";
+}
+
+.motto h5{
+    font-size: 1rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Myriad Pro";
+    text-align: right;
+    padding-right: 50px;
+}
+#art4{
+    color: #fff;
+}
+.row a{
+    text-decoration: none;
+    color: #fff;
+}
+#art4{
+    padding: 70px 0;
+}
+#art4 .col{
+    padding: 35px 10px;
+}
+#art4 h3{
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: "Open Sans";
+    padding: 15px 0;
+}
+.row p, a{
+    font-size: 1rem;
+    font-family: "Proxima Nova";
+    padding: 15px 0;
+}
+#art4 i{
+    font-size: 2.8rem;
+}
+#fitnessFirst{
+    background-image: url('img/fitnessfirst.jpg') ;
+    background-position:center;
+    background-size:cover
+}
+.col33{
+    text-align: center;
+    /* padding: 50px; */
+}
+/*.col33 h2, .col668*/ h2{
+    font-size: 2rem;
+    text-transform: uppercase;
+    font-weight: 300;
+    font-family: "Open Sans";
+    padding: 8px 0;
+}
+h6{
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-family: "Montserrat";
+}
+.col33 i{
+    color: grey;
+    padding: 8px 0;
+    font-size: 2rem;
+}
+p{
+    color: #464c50;
+    font-size: 1rem;
+    font-family: "Proxima Nova";
+    line-height: 1.5;
+}
+.col33 a{
+    color: var(--green);
+    font-size: 1rem;
+    text-decoration: none;
+}
+.textImage{
+    display: none;
+}
+#yourBody {
+    background-image: url('img/yourbody.jpg') ;
+    background-position: center;
+    background-size: cover;
+}
+#summerOfFun{
+    background-image: url('img/summeroffun.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#lifeStyle{
+    background-image: url('img/lifestyle.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.textPadding{padding: 30px;}
+.alignL{text-align: left;}
+.alignC{text-align: center;}
+
+#grape{
+    background-image: url('img/grape.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#mango{
+    background-image: url('img/mango.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#leaders{
+    background-image: url('img/footer_bg.jpg');
+    background-position: center;
+    background-size: cover;
+}
+#leaders .alignC{
+    padding: 100px 200px 300px 200px;
+}
+#contact{
+    background-color: #0c1119;
+}
+.col33 ul{
+    padding: 10px 0;
+}
+.col33 ul li{
+    display: inline-block;
+    list-style-type: none;
+    padding-right: 5px;
+}
+#contact i{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+.fa-facebook-f{background-color: #2e3092;}
+.fa-twitter{background-color: #00adef;}
+.fa-youtube{background-color: #ed3123;}
+.fa-linkedin-in{background-color: #16198f;}
+.fa-brands{
+    font-size: 1.5rem;
+    border-radius:50%;
+}
+form{
+    margin: auto;
+}
+.height30{height: 30px;}
+form input,button{
+    width: 32%;
+    margin:10px 50px;
+}
+
+@media only screen and (min-width: 768px){
+    
+    .width25{width: 25%;}
+    .fLeft{float: left;}
+    .fRight{float:right;}
+    .col33{width: 33.333%;}
+    .col66{width: 66.663%;}
+
+    .width22{width:22%}
+    .width44{width: 44%;}
+    .width50{width:50%}
+
+    nav{
+        max-width: 100%;
+        padding: 0;
+    }
+    /* nav ul{
+        min-width: 50%;
+    } */
+    nav img{
+        float: left;
+        padding: 40px 0 0 50px;
+    }
+    nav ul{
+        float: right;
+        padding-top: 60px;
+    }
+    nav ul li{
+        display: inline-block;
+        padding: 0 30px;
+    }
+    .motto{
+        left:100px;
+        bottom: 100px;
+    }
+    .container{
+        max-width: 1180px;
+        margin: auto;
+    }
+    .row::after{
+        display: table;
+        content: '';
+        clear: both;
+    }
+    /* .col66{
+        position: relative;
+    }
+    .textImage{
+        min-width: 150px;
+        display:inline-block;
+        position: absolute;
+        right: 40px;
+        bottom: 50px;
+    } */
+    .textImage::after{
+        display: table;
+        content: '';
+        clear: both;
+    }
+    #yourBody{
+        float: left;
+    }
+    form input{
+        padding-left: 5px;
+        float: left;
+        margin: 0 10px 0 0;
+    }
+
+    form button{
+        padding: 0 5px;
+        float: left;
+        margin: 0;
+    }
+    
+    #forum .fRight{
+        overflow: hidden;
+    }
+    
+    
+}
